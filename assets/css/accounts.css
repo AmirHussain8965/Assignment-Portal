@@ -1,0 +1,154 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* 
+    font-family: "Poppins", sans-serif;
+*/
+body{
+    padding: 0;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #F8FAFF;
+}
+::-webkit-scrollbar{
+    height: 0px;
+    width: 0px;
+    background-color: #FFFFFF14;
+}
+::-webkit-scrollbar-thumb{
+    background-color: #000000;
+}
+.accounts_section{
+    padding: 20px 15px;
+    position: relative;
+    width: 100%;
+    max-width: 450px;
+    margin: auto;
+    height: 100vh;
+    border: 1px solid red;
+    z-index: 5;
+    overflow-y: auto;
+    display: flex;
+    gap: 40px;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.accounts_section::before{
+    content: "";
+    height: 450px;
+    width: 450px;
+    background: linear-gradient(198.99deg, #0D6EFD 5.15%, #FFFFFF 65.08%);
+    border-radius: 50%;
+    position: absolute;
+    top: -148px;
+    left: -87px;
+    z-index: -1;
+}
+.accounts_img{
+    text-align: center;
+    margin-top: 50px;
+}
+.accounts_img img{
+    width: 100%;
+}
+.mytitle_main{
+    margin-top: 20px;
+}
+.mytitle_main h3{
+    font-weight: 600;
+    font-size: 20px;
+    color: #1F2937;
+}
+.mytitle_main p{
+    font-weight: 400;
+    font-size: 14px;
+    vertical-align: middle;
+    color: #6B7280;
+}
+.accounts_form_main{
+    margin-top: 20px;
+}
+.account_form_input{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 10px;
+}
+.account_form_input label{
+    font-weight: 400;
+    font-size: 14px;
+    vertical-align: middle;
+    color: #1F2937;
+}
+.account_form_input input{
+    width: 100%;
+    padding: 10px 16px;
+    background: #FFFFFF;
+    border: 1px solid #EFEFEF;
+    border-radius: 8px;
+    font-weight: 400;
+    font-size: 12px;
+    vertical-align: middle;
+    color: #6B7280;
+    outline: none;
+}
+.account_form_input input::placeholder{
+    font-weight: 400;
+    font-size: 12px;
+    color: #6B7280;
+}
+.accounts_sec_last_btn{
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.accounts_sec_last_btn button{
+    width: 100%;
+    background: linear-gradient(0deg, #1565C0 -15%, #0D6EFD 100%);
+    padding: 10px 16px;
+    border: none;
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 14px;
+    vertical-align: middle;
+    text-align: center;
+    border-radius: 30px;
+}
+.accounts_sec_last_btn p{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    text-align: right;
+    vertical-align: middle;
+    margin-bottom: 0;
+    color: #6B7280;
+}
+.accounts_sec_last_btn p a{
+    color: #1F2937;
+}
+.accounts_google_btn{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 16px;
+    align-items: center;
+}
+.accounts_google_btn p{
+    font-weight: 400;
+    font-size: 14px;
+    vertical-align: middle;
+    margin-bottom: 0;
+    color: #6B7280;
+}
+.accounts_google_btn button{
+    background: #FFFFFF;
+    border: 1px solid #EFEFEF;
+    padding: 8px 16px;
+    width: 100%;
+    text-align: center;
+    color: #6B7280;
+    border-radius: 30px;
+    font-weight: 500;
+    font-size: 14px;
+
+}
